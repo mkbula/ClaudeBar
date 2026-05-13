@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="248" height="248" alt="claudebar" src="https://github.com/user-attachments/assets/49c1d938-0e2a-471d-9504-029edf0e9ba2" />
+<img width="248" height="248" alt="claudebar" src="https://github.com/user-attachments/assets/0ed328aa-78b8-4770-a119-491e2649084c" />
 
 ### ClaudeBar
 
@@ -12,7 +12,7 @@ Menu-bar status for Claude Code sessions, on macOS.
 
 </div>
 
-https://github.com/user-attachments/assets/a02ff9d7-cb8d-41a3-b3c8-0f085354e754
+https://github.com/user-attachments/assets/89fd9e54-1f9c-4309-8677-fa713e9aa8e5
 
 ## Install
 
