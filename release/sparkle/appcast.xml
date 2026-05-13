@@ -1,0 +1,18 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>ClaudeBar</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Wed, 13 May 2026 17:04:05 +0200</pubDate>
+            <sparkle:version>0.1.0</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul>
+<li>Initial release.</li>
+</ul>
+]]></description>
+            <enclosure url="https://dl.maciejbula.dev/claudebar/ClaudeBar-0.1.0.dmg" length="2781699" type="application/octet-stream" sparkle:edSignature="HqY9vhK5D2yzFs9hX73RDdNoOtpoyJUn35lHP5+IUMx84bzXhg88Yssyy3zWtFdZEIuyo5TyVP/ii6Yp+lBVBg=="/>
+        </item>
+    </channel>
+</rss>

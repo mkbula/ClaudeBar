@@ -1,0 +1,43 @@
+# Xcode
+build/
+DerivedData/
+*.xcodeproj
+xcuserdata/
+*.xcworkspace
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+!default.mode1v3
+!default.mode2v3
+!default.perspectivev3
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.xcscmblueprint
+*.hmap
+*.dSYM
+*.dSYM.zip
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+Package.resolved
+.swiftpm/
+
+# CI
+.github/secrets/
+
+mock.sh
+scripts/
+
+# Release artifacts and secrets
+dist/
+tools/
+.env
+.env.release
+*.key
+*.dmg
+*.app/
