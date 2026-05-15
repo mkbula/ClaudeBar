@@ -16,7 +16,7 @@ https://github.com/user-attachments/assets/89fd9e54-1f9c-4309-8677-fa713e9aa8e5
 
 ## Install
 
-- **Signed DMG ($2.99)** — [buy via Creem](https://creem.io). Auto-updates via Sparkle.
+- **Signed DMG ($2.99)** — [buy via Creem](https://www.creem.io/payment/prod_2JN9Y60CfCZzdKgrFSFTbI). Auto-updates via Sparkle.
 - **Build from source (free)** — see [Build](#build).
 
 ## What it does
