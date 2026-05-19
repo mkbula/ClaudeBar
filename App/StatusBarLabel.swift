@@ -34,7 +34,6 @@ struct StatusBarLabel: View {
                 if let detail = store.detailText {
                     Text(detail)
                         .font(.system(size: 9))
-                        .foregroundStyle(.secondary)
                         .lineLimit(1)
                         .truncationMode(.middle)
                         .transition(.opacity)

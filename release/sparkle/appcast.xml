@@ -3,6 +3,21 @@
     <channel>
         <title>ClaudeBar</title>
         <item>
+            <title>0.1.1</title>
+            <pubDate>Tue, 19 May 2026 13:53:33 +0200</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul>
+<li>Minor - fix secondary color for action text</li>
+</ul>
+]]></description>
+            <enclosure url="https://dl.maciejbula.dev/claudebar/ClaudeBar-0.1.1.dmg" length="2781557" type="application/octet-stream" sparkle:edSignature="MzbmhMO6okeXOK/YGlAOKZBAD4X+iNpAc6KSTlpa3k5YzUH4VDelrS1cm/E2uKNGZEmd13hxmNX5ivLdVMIYCA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://dl.maciejbula.dev/claudebar/ClaudeBar2-0.1.0.delta" sparkle:deltaFrom="0.1.0" length="29786" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Deb9FRln2N4KW2sOpKSqH57JsGHQBTORBpZbkLyoBK7H4bmCNiqv4YWTnAqLKxHLNmR2H3QGt20tt3gbKs6ICg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.0</title>
             <pubDate>Wed, 13 May 2026 17:04:05 +0200</pubDate>
             <sparkle:version>0.1.0</sparkle:version>
